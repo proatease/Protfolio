@@ -1,0 +1,3 @@
+import React from 'react';
+
+import {journey} from '../data/journey';export default function Journey(){return <section id="journey" className="section journey-section"><div className="wrap"><div className="section-heading"><span className="section-index">05 / THE JOURNEY</span><h2>Still writing<br/><em>the story.</em></h2></div><div className="timeline">{journey.map((item,i)=><article className="timeline-item" key={i}><span className="timeline-date">{item.date}</span><span className="timeline-marker"/><div className="timeline-body"><span className="tiny-label">{item.type}</span><h3>{item.title}</h3><p>{item.detail}</p></div></article>)}</div></div></section>}
