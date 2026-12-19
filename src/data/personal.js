@@ -7,5 +7,5 @@ export const personal = {
   status:'Open to internship opportunities',
   intro:'I build practical software and explore the possibilities of AI, computer vision, and thoughtful web experiences.',
   about:'I am pursuing a Bachelor of Engineering in Computer Engineering at Khwopa College of Engineering, Tribhuvan University. My projects span machine learning, computer vision, backend APIs, algorithms, and interactive web applications. I learn by building, testing ideas, and collaborating with others, and I am seeking an internship where I can contribute while growing as an engineer.',
-  formspreeEndpoint:'' // Add your complete https://formspree.io/f/... endpoint here.
+  formspreeEndpoint:'https://formspree.io/f/xgaylrgk' // Add your complete https://formspree.io/f/... endpoint here.
 };
